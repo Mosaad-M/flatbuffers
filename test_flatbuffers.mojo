@@ -17,7 +17,7 @@ def assert_eq_u8(actual: UInt8, expected: UInt8, msg: String = "") raises:
     if actual != expected:
         var m = "expected " + String(expected) + " got " + String(actual)
         if msg.byte_length() > 0:
-            m = msg + ": " + m
+            m = msg + ": " + String(m)
         raise Error(m)
 
 
@@ -25,7 +25,7 @@ def assert_eq_u16(actual: UInt16, expected: UInt16, msg: String = "") raises:
     if actual != expected:
         var m = "expected " + String(expected) + " got " + String(actual)
         if msg.byte_length() > 0:
-            m = msg + ": " + m
+            m = msg + ": " + String(m)
         raise Error(m)
 
 
@@ -33,7 +33,7 @@ def assert_eq_u32(actual: UInt32, expected: UInt32, msg: String = "") raises:
     if actual != expected:
         var m = "expected " + String(expected) + " got " + String(actual)
         if msg.byte_length() > 0:
-            m = msg + ": " + m
+            m = msg + ": " + String(m)
         raise Error(m)
 
 
@@ -41,7 +41,7 @@ def assert_eq_i32(actual: Int32, expected: Int32, msg: String = "") raises:
     if actual != expected:
         var m = "expected " + String(expected) + " got " + String(actual)
         if msg.byte_length() > 0:
-            m = msg + ": " + m
+            m = msg + ": " + String(m)
         raise Error(m)
 
 
@@ -49,7 +49,7 @@ def assert_eq_u64(actual: UInt64, expected: UInt64, msg: String = "") raises:
     if actual != expected:
         var m = "expected " + String(expected) + " got " + String(actual)
         if msg.byte_length() > 0:
-            m = msg + ": " + m
+            m = msg + ": " + String(m)
         raise Error(m)
 
 
@@ -57,7 +57,7 @@ def assert_eq_int(actual: Int, expected: Int, msg: String = "") raises:
     if actual != expected:
         var m = "expected " + String(expected) + " got " + String(actual)
         if msg.byte_length() > 0:
-            m = msg + ": " + m
+            m = msg + ": " + String(m)
         raise Error(m)
 
 
